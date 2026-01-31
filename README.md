@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Pradeep 👋
 
-<!--
-**Pradeep0212/Pradeep0212** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student at JECRC University  
+🚀 Focused on building strong fundamentals  
 
-Here are some ideas to get you started:
+### 🛠 Skills
+- Python (Beginner)
+- Java (Beginner)
+- C
+- SQL / DBMS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Currently Working On
+- Python practice programs
+- DBMS concepts and SQL queries
+
+### 📌 Goal
+Become industry-ready by the end of my BCA.
